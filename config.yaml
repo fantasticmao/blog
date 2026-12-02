@@ -4,8 +4,17 @@ theme: "momo"
 
 locale: "zh-hans"
 defaultContentLanguage: "zh-hans"
-disableKinds: ["taxonomy", "term"]
 enableEmoji: true
+
+disableKinds:
+  - taxonomy
+  - term
+outputs:
+  home:
+    - html
+    - rss
+  section:
+    - html
 
 markup:
   goldmark:

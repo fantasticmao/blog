@@ -1,9 +1,9 @@
 #!/bin/sh
 
-# convert image to png, width defaults to 500
+# convert image to png, width defaults to 1000
 #   ./convert.sh image input.heic        -> input.png
 #   ./convert.sh image input.heic 800
-# convert video to mp4, width defaults to 500
+# convert video to mp4, width defaults to 1000
 #   ./convert.sh video input.mov         -> input.mp4
 #   ./convert.sh video input.mov 800
 
@@ -20,7 +20,7 @@ fi
 
 input=$2
 filename=${input%.*}
-size=${3:-500}
+size=${3:-1000}
 
 case "$1" in
 image)
