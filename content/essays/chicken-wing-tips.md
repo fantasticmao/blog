@@ -1,6 +1,10 @@
 ---
 title: "鸡尖"
 date: 2026-10-28T08:00:00+08:00
+images:
+  - /images/chicken-wing-tips/house.png
+aliases:
+  - "/life/chicken-wing-tips/"
 ---
 
 我奶奶在我小学的时候去世了，我爷爷则是在我大学的时候，距今已有十多年时间。他们的相貌，我早已忘却，只在过年上香时候，看见了遗照，才能和回忆对应起来。<!--more-->

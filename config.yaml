@@ -1,0 +1,52 @@
+baseURL: "https://blog.fantasticmao.cn"
+title: "FantasticMao"
+theme: "momo"
+
+locale: "zh-hans"
+defaultContentLanguage: "zh-hans"
+disableKinds: ["taxonomy", "term"]
+enableEmoji: true
+
+markup:
+  goldmark:
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block: [["$$", "$$"]]
+          inline: [["$", "$"]]
+    renderer:
+      unsafe: true
+  highlight:
+    style: "github"
+
+services:
+  googleAnalytics:
+    id: "G-FBHKYP5SYE"
+
+params:
+  author: "fantasticmao"
+  description: "FantasticMao 的博客"
+  icpRecord: "浙ICP备17009730号"
+  utterances:
+    repo: "fantasticmao/blog"
+    issueTerm: "og:title"
+    theme: "github-light"
+
+menus:
+  main:
+    - name: "首页"
+      weight: 1
+      url: "/"
+    - name: "编程"
+      weight: 2
+      url: "/programming"
+    - name: "随笔"
+      weight: 3
+      url: "/essays"
+    - name: "动态"
+      weight: 4
+      url: "/moments"
+    - name: "关于我"
+      weight: 5
+      url: "/about"
