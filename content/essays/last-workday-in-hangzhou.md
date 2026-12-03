@@ -13,4 +13,4 @@ date: 2025-01-10T08:00:00+08:00
 
 心里默默，和这眨眼三年的经历，说道再见安好。
 
-![sitting-in-my-car](/images/last-workday-in-hangzhou/sitting-in-my-car.jpeg)
+{{< figure src="/images/last-workday-in-hangzhou/sitting-in-my-car.jpeg" alt="sitting-in-my-car" width="500" >}}

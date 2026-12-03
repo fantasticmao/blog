@@ -54,7 +54,24 @@ runState 表示线程池在生命周期内的运行状态，其初始值为 RUNN
 | TIDYING    | 010  | 所有任务已经终止，workerCount 已经为零，准备调用 `terminated()` 钩子方法 |
 | TERMINATED | 011  | 调用 `terminated()` 钩子方法已经完成                                     |
 
-![threadpoolexecutor-state-machine.png](/images/java-source-code-in-threadpoolexecutor/threadpoolexecutor-state-machine.png)
+```mermaid
+stateDiagram-v2
+    direction LR
+
+    [*] --> RUNNING: 创建线程池
+
+    RUNNING --> SHUTDOWN: 调用 shutdown()
+    RUNNING --> STOP: 调用 shutdownNow()
+
+    SHUTDOWN --> STOP: 调用 shutdownNow()
+    SHUTDOWN --> TIDYING: 当池中和队列中的任务都为空
+
+    STOP --> TIDYING: 当池中的任务为空
+
+    TIDYING --> TERMINATED: 调用 terminated() 已经完成
+
+    TERMINATED --> [*]
+```
 
 将 runState 设计成上述五个枚举值的原因在于 ThreadPoolExecutor 内部的工作机制。首先，ThreadPoolExecutor 包含了一个用于缓冲任务执行的 workQueue，所以在关闭线程池的时候也需要考虑到 workQueue 中的线程状态（是否需要中断线程）。此外，ThreadPoolExecutor 还提供了一些待实现的扩展方法：`beforeExecute(Thread, Runnable)`、`afterExecute(Runnable, Throwable)`、`terminated()`，因此这些方法的执行进度也需要被考虑在线程池的运行状态之内。
 
