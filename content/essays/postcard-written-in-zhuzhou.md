@@ -15,4 +15,4 @@ date: 2025-06-19T08:00:00+08:00
 
 爱你的爸爸。❤️
 
-![changsha.png](/images/postcard-written-in-zhuzhou/mao-sculpture.png)
+![mao-sculpture](/images/postcard-written-in-zhuzhou/mao-sculpture.jpeg)

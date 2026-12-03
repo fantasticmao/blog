@@ -20,4 +20,4 @@ date: 2025-01-24T08:00:00+08:00
 
 最后，感谢您对这一问题的关注，期待得到您的答复。也祝您和家人新年快乐，健康平安幸福。
 
-![my-broken-su7.png](/images/hello-mr-jiaqing/my-broken-su7.png)
+![my-broken-su7](/images/hello-mr-jiaqing/my-broken-su7.jpeg)

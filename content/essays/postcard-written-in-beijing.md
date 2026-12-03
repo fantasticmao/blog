@@ -11,4 +11,4 @@ date: 2026-07-19T08:00:00+08:00
 
 爱你的爸爸。❤️
 
-![phoenix-crown.png](/images/postcard-written-in-beijing/phoenix-crown.png)
+![phoenix-crown](/images/postcard-written-in-beijing/phoenix-crown.jpeg)
