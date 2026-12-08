@@ -60,6 +60,8 @@ jobs:
           username: ${{ secrets.ECS_USERNAME }}
           password: ${{ secrets.ECS_PASSWORD }}
           port: ${{ secrets.ECS_PORT }}
+          timeout: 30s
+          command_timeout: 5m
           source: ${{ needs.build.outputs.release_id }}.tar.gz
           target: /opt/maomao/blog/artifacts/
       - name: Deploy
@@ -69,6 +71,8 @@ jobs:
           username: ${{ secrets.ECS_USERNAME }}
           password: ${{ secrets.ECS_PASSWORD }}
           port: ${{ secrets.ECS_PORT }}
+          timeout: 30s
+          command_timeout: 5m
           script: /opt/maomao/blog/deploy.sh ${{ needs.build.outputs.release_id }}
       - name: Health check
         run: curl --fail --silent --show-error --retry 5 --retry-delay 3 --retry-connrefused 'https://blog.fantasticmao.cn'
