@@ -37,10 +37,13 @@ params:
   author: "fantasticmao"
   description: "FantasticMao 的博客"
   icpRecord: "浙ICP备17009730号"
-  utterances:
+  giscus:
     repo: "fantasticmao/blog"
-    issueTerm: "og:title"
-    theme: "github-light"
+    repoId: "MDEwOlJlcG9zaXRvcnk3NDIwMTYwMg=="
+    category: "Comments"
+    categoryId: "DIC_kwDOBGw6As4DNH2k"
+    mapping: "og:title"
+    theme: "light"
 
 menus:
   main:
