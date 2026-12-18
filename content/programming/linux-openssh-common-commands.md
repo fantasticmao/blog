@@ -129,11 +129,3 @@ scp [user@]host:[file] ... path
 ```shell
 scp -r [user@]host:[path/directory] path
 ```
-
-## sftp
-
-略，详细内容请查看 [官方文档](https://www.ssh.com/ssh/sftp)。
-
-## sshd
-
-略，详细内容请查看 [官方文档](https://www.ssh.com/ssh/sshd)。

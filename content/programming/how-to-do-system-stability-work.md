@@ -3,11 +3,11 @@ title: "如何去做系统的稳定性工作"
 date: 2025-08-05T20:00:00+08:00
 ---
 
-# 网友问题
+## 网友问题
 
 面试问平时系统稳定性怎么做，这种问题该怎么答，我能想到的就是做好限流，监控，降级这些。
 
-# 我的回答
+## 我的回答
 
 ![system-stability-work.png](/images/how-to-do-system-stability-work/system-stability-work.png)
 
